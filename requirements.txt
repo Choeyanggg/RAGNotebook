@@ -1,0 +1,45 @@
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Embeddings and LLMs
+langchain-openai
+langchain-ollama
+openai
+ollama
+sentence-transformers
+
+# Vector Database
+chromadb
+
+# PDF Loaders
+pymupdf
+pypdf
+
+# Tokenization
+tiktoken
+
+# API Backend
+fastapi
+uvicorn
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+
+# HTTP Requests
+requests
+
+# Numerical Operations
+numpy
+
+# Progress Bars
+tqdm
+
+# Jupyter Notebook Support
+jupyter
+ipykernel
